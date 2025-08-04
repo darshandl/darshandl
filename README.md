@@ -54,6 +54,9 @@ With over 4 years of experience, I specialize in transforming complex datasets i
 > Collection of interactive Tableau dashboards analyzing trends in sales, foreign investment, call center operations, automotive data, and employee behavior—built to uncover insights and enable data-driven decisions.
 > #### 📊 [Another repo](https://github.com/darshandl/data-analytics-dashboard)
 
+### 📊 [Power BI Analysis Dashboards (Power BI)](https://github.com/darshandl/PowerBi-Analysis)
+> A curated collection of dynamic Power BI dashboards covering operational performance, disaster recovery tracking, resource allocation, and data quality insights. Updated regularly to showcase practical data modeling, DAX measures, and interactive reporting solutions for real-world decision-making.
+
 ---
 
 ## 💼 Work Experience
