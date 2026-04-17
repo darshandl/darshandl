@@ -59,41 +59,6 @@ With over 4 years of experience, I specialize in transforming complex datasets i
 
 ---
 
-## 💼 Work Experience
-
-### 📍 Florida Division of Emergency Management  
-*Data Analyst | May 2024 – Present*
-- Developed real-time reporting system with Azure + Power BI for FEMA grant tracking
-- Automated workflows in Python; 95% faster than legacy system
-- Supported statewide emergency events and data visualizations for management
-
-### 📍 Centene Corporation  
-*Data Analyst | Aug 2023 – May 2024*
-- Created data-driven Tableau dashboards to support executive strategy
-- Streamlined ETL pipelines using MySQL, R, and Python
-- Enhanced customer retention by 15% through predictive analytics
-
-### 📍 Mike Sierra, India  
-*Data Analyst | Jun 2019 – Nov 2021*
-- Built end-to-end reporting for marketing and inventory systems
-- Reduced SQL query execution time by 50%
-- Applied Python models for pattern recognition and insights
-
----
-
-## 🎓 Education & Certifications
-
-🎓 **M.S. Computer Science**, University of Houston  
-🎓 **B.E. Information Technology**, GTU  
-
-📜 **Certifications**  
-- AWS Certified Solutions Architect – Associate  
-- Azure Databricks & Spark  
-- Machine Learning with Python  
-- Data Science in Python (Coursera)
-
----
-
 ## 📊 Let’s Talk Data!
 
 From data pipelines to predictive models to pixel-perfect dashboards, I bring storytelling to stats and meaning to metrics.
