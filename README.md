@@ -1,3 +1,4 @@
+```md
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,50:6C63FF,100:5271ff&height=210&section=header&text=Darshan%20Lakhankiya&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Data%20Scientist%20%7C%20Machine%20Learning%20%7C%20Analytics%20%7C%20Visualization&descSize=16&descAlignY=53&animation=fadeIn" />
 </p>
@@ -96,6 +97,30 @@ A collection of Power BI dashboards covering operational performance, disaster r
 
 ---
 
+## 💼 Experience
+
+### 🧠 Data Scientist — Simeon Global
+**Oct 2025 – Present | USA**
+
+Building machine learning models, forecasting solutions, LLM-powered internal tools, automated analytics workflows, and cloud-based data platforms using **Python, SQL, R, Spark, Azure, LangChain, and Power BI**.
+
+### 🌪️ Senior Data Analyst — Florida Division of Emergency Management
+**May 2024 – Sep 2025 | USA**
+
+Developed data pipelines, operational analytics, forecasting solutions, and Power BI reporting systems supporting **disaster recovery, grant operations, workforce planning, and emergency management**.
+
+### 🏥 Data Analyst — Centene Corporation
+**Aug 2023 – Apr 2024 | USA**
+
+Applied **statistical modeling, SQL, ETL, and Tableau** to healthcare cost, enrollment, utilization, and member-retention analytics.
+
+### 📊 Data Analyst — Mike Sierra
+**Jun 2020 – Nov 2021 | India**
+
+Built **Python, SQL Server, Power BI, and Power Query** workflows for inventory, sales, marketing, and operational analytics.
+
+---
+
 ## 🎯 What I Work On
 
 - 🤖 Machine Learning & Predictive Modeling
@@ -104,6 +129,25 @@ A collection of Power BI dashboards covering operational performance, disaster r
 - ✨ LLM & AI-powered Analytics
 - 📊 Power BI & Tableau Dashboards
 - ☁️ Cloud Analytics & Data Platforms
+
+---
+
+## 🎓 Education
+
+### 🎓 Master of Science in Computer Science
+**University of Houston, USA**  
+December 2023
+
+### 🎓 Bachelor of Engineering in Information Technology
+**Gujarat Technological University, India**  
+June 2021
+
+---
+
+## 🏅 Certifications
+
+- **Microsoft Certified: Data Analyst Associate**
+- **AWS Certified Solutions Architect – Associate**
 
 ---
 
@@ -133,3 +177,4 @@ From **machine learning models and automated pipelines** to **interactive dashbo
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5271ff,50:6C63FF,100:7b2ff7&height=100&section=footer" />
 </p>
+```
