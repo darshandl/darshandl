@@ -1,4 +1,3 @@
-```md
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,50:6C63FF,100:5271ff&height=210&section=header&text=Darshan%20Lakhankiya&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Data%20Scientist%20%7C%20Machine%20Learning%20%7C%20Analytics%20%7C%20Visualization&descSize=16&descAlignY=53&animation=fadeIn" />
 </p>
@@ -177,4 +176,3 @@ From **machine learning models and automated pipelines** to **interactive dashbo
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5271ff,50:6C63FF,100:7b2ff7&height=100&section=footer" />
 </p>
-```
