@@ -135,11 +135,11 @@ Built **Python, SQL Server, Power BI, and Power Query** workflows for inventory,
 
 ### 🎓 Master of Science in Computer Science
 **University of Houston, USA**  
-December 2023
+January 2022 - December 2023
 
 ### 🎓 Bachelor of Engineering in Information Technology
 **Gujarat Technological University, India**  
-June 2021
+August 2017 - June 2021
 
 ---
 
@@ -147,15 +147,6 @@ June 2021
 
 - **Microsoft Certified: Data Analyst Associate**
 - **AWS Certified Solutions Architect – Associate**
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=darshandl&show_icons=true&theme=transparent&hide_border=true&title_color=7b2ff7&icon_color=5271ff" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshandl&layout=compact&theme=transparent&hide_border=true&title_color=7b2ff7" height="165" />
-</p>
 
 ---
 
