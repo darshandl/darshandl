@@ -133,11 +133,11 @@ Built **Python, SQL Server, Power BI, and Power Query** workflows for inventory,
 
 ## 🎓 Education
 
-### 🎓 Master of Science in Computer Science
+### Master of Science in Computer Science
 **University of Houston, USA**  
 January 2022 - December 2023
 
-### 🎓 Bachelor of Engineering in Information Technology
+### Bachelor of Engineering in Information Technology
 **Gujarat Technological University, India**  
 August 2017 - June 2021
 
