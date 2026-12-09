@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/darshanlakhankiya/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:darshanlakh07@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=14B8A6&label=PROFILE+VIEWS" alt="Profile views"/>
@@ -222,7 +222,7 @@ class Darshan:
 
 <p align="center">
   <b>Open to conversations about data engineering, analytics and BI roles.</b><br/>
-  The fastest way to reach me is <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE">LinkedIn</a> or <a href="mailto:darshanlakh07@gmail.com">email</a>.
+  The fastest way to reach me is <a href="https://www.linkedin.com/in/darshanlakhankiya/">LinkedIn</a> or <a href="mailto:darshanlakh07@gmail.com">email</a>.
 </p>
 
 <p align="center">
