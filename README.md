@@ -186,11 +186,11 @@ class Darshan:
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=darshandl&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=github_dark&bg_color=0d1117&title_color=14B8A6&icon_color=14B8A6"/>
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=darshandl&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=0F766E&icon_color=0F766E" alt="GitHub stats"/>
+    <!-- <img height="170" src="https://github-readme-stats.vercel.app/api?username=darshandl&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=0F766E&icon_color=0F766E" alt="GitHub stats"/> >
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=darshandl&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=14B8A6"/>
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshandl&layout=compact&hide_border=true&title_color=0F766E" alt="Top languages"/>
+    
   </picture>
 </p>
 
@@ -201,9 +201,9 @@ class Darshan:
   </picture>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=darshandl&bg_color=0d1117&color=c9d1d9&line=14B8A6&point=ffffff&area=true&area_color=14B8A6&hide_border=true" width="100%" alt="Contribution graph"/>
-</p>
+</p> >
 
 <!-- Optional contribution snake. Add .github/workflows/snake.yml (included), run it once from the Actions tab, then uncomment this block.
 <p align="center">
