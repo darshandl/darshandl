@@ -201,9 +201,9 @@ class Darshan:
   </picture>
 </p>
 
-<!-- <p align="center">
+ <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=darshandl&bg_color=0d1117&color=c9d1d9&line=14B8A6&point=ffffff&area=true&area_color=14B8A6&hide_border=true" width="100%" alt="Contribution graph"/>
-</p> >
+</p>
 
 <!-- Optional contribution snake. Add .github/workflows/snake.yml (included), run it once from the Actions tab, then uncomment this block.
 <p align="center">
