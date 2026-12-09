@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/darshandl">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=14B8A6&center=true&vCenter=true&width=640&lines=I+turn+messy+data+into+decisions;Pipelines+%E2%86%92+Models+%E2%86%92+Dashboards;Python+%7C+SQL+%7C+Power+BI+%7C+Microsoft+Fabric;Forecasting%2C+anomaly+detection%2C+automation" alt="Typing intro"/>
   </a>
 </p>
@@ -18,7 +18,6 @@
   <a href="https://www.linkedin.com/in/darshanlakhankiya/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:darshanlakh07@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=14B8A6&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 ---
@@ -189,31 +188,31 @@ class Darshan:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=github_dark&bg_color=0d1117&title_color=14B8A6&icon_color=14B8A6"/>
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=0F766E&icon_color=0F766E" alt="GitHub stats"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=darshandl&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=github_dark&bg_color=0d1117&title_color=14B8A6&icon_color=14B8A6"/>
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=darshandl&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=0F766E&icon_color=0F766E" alt="GitHub stats"/>
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=14B8A6"/>
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&title_color=0F766E" alt="Top languages"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=darshandl&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=14B8A6"/>
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshandl&layout=compact&hide_border=true&title_color=0F766E" alt="Top languages"/>
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&theme=github-dark-blue&background=0d1117&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6"/>
-    <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&ring=0F766E&fire=0F766E&currStreakLabel=0F766E" alt="GitHub streak"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=darshandl&hide_border=true&theme=github-dark-blue&background=0d1117&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6"/>
+    <img src="https://streak-stats.demolab.com?user=darshandl&hide_border=true&ring=0F766E&fire=0F766E&currStreakLabel=0F766E" alt="GitHub streak"/>
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=c9d1d9&line=14B8A6&point=ffffff&area=true&area_color=14B8A6&hide_border=true" width="100%" alt="Contribution graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=darshandl&bg_color=0d1117&color=c9d1d9&line=14B8A6&point=ffffff&area=true&area_color=14B8A6&hide_border=true" width="100%" alt="Contribution graph"/>
 </p>
 
 <!-- Optional contribution snake. Add .github/workflows/snake.yml (included), run it once from the Actions tab, then uncomment this block.
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" alt="Contribution snake"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darshandl/darshandl/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/darshandl/darshandl/output/github-snake.svg" alt="Contribution snake"/>
   </picture>
 </p>
 -->
