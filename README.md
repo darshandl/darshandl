@@ -162,7 +162,7 @@ class Darshan:
 | **Data Analytics Consultant** | Simeon Global Consulting (client: FDEM) | Aug 2026 – Present |
 | **Data Analyst** | Simeon Global Consulting (client: FDEM) | Oct 2025 – Aug 2026 |
 | **Data Analyst** | Florida Division of Emergency Management | May 2024 – Sep 2025 |
-| **Data and Finance Analyst** | University of Houston | Feb 2024 – May 2024 |
+| **Business Analyst** | University of Houston | Feb 2024 – May 2024 |
 | **Research Assistant** | University of Houston | Feb 2022 – Dec 2023 |
 | **Data Analyst** | Mike Sierra, Ahmedabad | Jun 2020 – Nov 2021 |
 
